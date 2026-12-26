@@ -1,0 +1,313 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #08090d;
+    color: #e8e2d6;
+    font-family: Gerogia, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+    font-size: 3.5rem;
+    color: #c9a86a;
+    letter-spacing: 6px;
+    text-align: center;
+    text-shadow: 0 0 20px rgba(201, 168, 106, 0,4) ;
+    animation: fadeIn 3s ease-in-out;
+
+}
+#start-btn {
+    background-color: transparent;
+    color: #c9a86a;
+    border: 1px solid #c0a86a;
+    padding: 15px 35px;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    cursor: pointer;
+    border-radius: 4px;
+    animation: fadeIn 2s ease-in-out;
+    animation-fill-mode: backwards;
+    
+}
+#start-btn:hover {
+    background-color: #c9a86a;
+    color: #08090d;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+#doors-screen {
+    display: none;
+}
+.doors-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.doors-container button {
+    width: 180px;
+    height: 300px;
+    background: #30251c, #100d0b;
+    border: 3px solid #6b5235;
+    border-radius: 90px 90px 8px 8px;
+    color: #c9a86a;
+    font-family: Georgia, serif;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+.doors-container button :hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px rgba(201, 168, 106, 0,4);
+    
+
+}
+
+#forgotten-room {
+    display: none;
+    background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.8)),
+    url("asset/imades/forgottenroom.jpg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    
+    
+    color: #e8e2d6;
+    padding: 40px;
+    border: 1px solid #6b5235;
+    border-radius: 12px;
+    max-width: 700px;
+    width: 90%;
+    box-sizing: border-box;
+    text-align: center;
+}
+#clock-btn {
+    background-color: #241b15;
+    color: #c9a86a;
+    border: 2px solid #6b5235;
+    padding: 20px 30px;
+    border-radius: 8px;
+    font-family: Georgia,  serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#clock-btn:hover {
+    box-shadow: 0 0 25px rgba(201, 168, 0.4);
+    transform: scale(1.05);
+}
+#drawer-code {
+    background: #120e0b;
+    color: #c9a86a;
+    border: 2px solid #6b5235;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1,2rem;
+    text-align: center;
+    width: 180px;
+    outline: none;
+
+}
+#drawer-code:focus {
+    background-color: #c9a86a;
+    box-shadow: 0 0 15px rgba(201, 168, 0.4);
+}
+#unlock-btn {
+    background: #30251c;
+    text-emphasis-color: #c9a86a;
+    border: 1px solid #6b5235;
+    padding: 12px 25pox;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.35 ease;
+}
+#unlock-btn:hover {
+    box-shadow: 0 0 25px rgba(201, 168, 0.4);
+    transform: scale(1.05);
+}
+#inventory-btn {
+    background: transparent;
+    color: #c9a86a;
+    border: 1px solid #c9a86a;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+#inventory-panel {
+    display: none;
+    background: #15110e;
+    border: 1px solid #6b5235;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+    box-shadow:  0 0 25px rgba(0, 0, 0, 0.6);
+}
+#inventory-list {
+    list-style: none;
+    padding: 0;
+
+}
+
+#inventory-list li {
+    color: #c9a86a;
+    padding: 10px;
+    border-bottom: 1px solid #6b5235;
+}
+#whispering-room {
+    display: none;
+}
+#mirrors-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+#mirrors-container button {
+    width: 160px;
+    height: 250px;
+    background: linear-gradient(135deg, #202b35, #05080c );
+    border: 5px ridge #8b8f91;
+    border-radius: 80px 80px 12px 12px;
+    color: #d6dc09;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+#mirror-keyhole {
+    display: none;
+}
+#mirror-secret {
+    color: #c9a86a;
+    font-style: italic;
+    letter-spacing: 1px;
+    line-height: 1.8;
+    margin-top: 20px;
+    text-shadow: 0 0 15px rgba(201, 168, 106, 0.3);
+
+}
+
+#forbidden-room {
+    display: none;
+    animation: fadeIn 0.8s ease-in-out, flicker 6s infinite;
+    background: radial-gradient(circle at center, #2a1015 0%, #12090c 50%, #050507 100%);
+    color: #e8e2d6;
+    padding: 50px, 35px;
+    border: 1px solid #5c252d;
+    border-radius: 12px;
+    max-width: 750px;
+    width: 90%;
+    box-sizing: border-box;
+    text-align: center;
+    box-shadow: 0 0 70px rgba(120, 20, 35, 0.25);
+}
+#forbidden-room h2 {
+    color: #c77b83;
+    font-size: 2.5rem;
+    letter-spacing: 4px;
+    text-shadow: 0 0 25px rgba(199, 70, 90, 0.4);
+
+}
+#ending-screen {
+    display: none;
+
+}
+#doors-screen,
+#forgotten-room,
+#whispering-room,
+#forbidden-room,
+#ending-screen {
+    animation: fadeIn 0.8s ease-in-out;
+}
+@keyframes flicker {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    45% {
+        opacity: 0.85;
+    }
+
+    50% {
+        opacity: 0.65;
+    }
+
+    55% {
+        opacity: 0.9;
+    }
+
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+        box-sizing: border-box;
+    }
+    
+    h1 {
+        font-size: 2rem;
+        letter-spacing: 3px;
+    }
+
+    #forgotten-room {
+        width: 100%;
+        padding: 20px;
+    }
+
+    #mirrors-container button  {
+        width: 130px;
+        height: 210px;
+        font-size: 0.8rem;
+    }
+
+    .doors-container button {
+        width: 140px;
+        height: 239px;
+    }
+
+
+}
+
+
+#leave-btn,
+#chair-btn {
+    background: transparent;
+    color:  #e8c5c8;
+    border: 1px solid #8b3a45;
+    padding: 15px 25px;
+    margin: 12px;
+    border-radius: 6px;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#leave-btn:hover,
+#chair-btn:hover {
+    background: #8b3a45;
+    color: #ffffff;
+    box-shadow: 0 0 25px rgba(199, 70, 90, 0.4);
+    transform: translateY(-3px);
+}
+   
+
+
+
+
+
+

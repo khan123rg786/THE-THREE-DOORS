@@ -1,0 +1,107 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Three Doors</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="opening-screen">
+        <h1>THE THREE DOORS</h1>
+        <p>Three doors. Three secrets. One choice that changes everything</p>
+        <button id="start-btn">ENTER THE UNKNOWN</button>
+    </section>
+    <section id="doors-screen">
+        <h2>CHOOSE YUOR DESTINY</h2>
+        <p>Three doors stand before you. Choose wisely</p>
+        <div class="doors-container">
+        <button id="door-one">THE FORGOTTEN</button>
+        <button id="door-two">THE WHISPERING</button>
+        <button id="door-three">THE FORBIDDEN</button>
+        </div>
+
+    </section>
+    <section id="forgotten-room">
+        <img src="asset/imades/forgottenroom.jpg.jpg"
+        alt="forgottenroom" width="300">
+        <h2>THE FORGOTTEN ROOM</h2>
+        <p>Dust covers the furniture. A broken clock hangs on the wall. Someone has been here before you</p>
+        <button id="door-one">THE FORGOTTEN</button>
+        <button id="clock-btn">EXAMINE THE BROKEN CLOCK</button>
+        <p id="clock-clue"></p>
+        <h3>THE LOCKED DRAWER</h3>
+        <input type="text" id="drawer-code" maxlength="3" inputmode="numeric" placeholder="Enter 3-digit code">
+        <button id="unlock-btn">UNLOCK</button>
+        <p id="drawer-message"></p>
+         <button id="inventory-btn">INVENTORY</button>
+         <div id="inventory-panel">
+            <h3>YOUR INVENTORY</h3>
+            <ul id="inventory-list"></ul>
+         </div>
+        <button id="return-btn">RETURN TO THE DOORS</button>
+
+    </section>
+    
+    <section>
+        <section id="whispering-room">
+            <h2>THE WHISPERING CHAMBER</h2>
+            <P>Three mirrors stand beneath a shattared ceiling. A voice whispers: "Only one reflection speaks the truth</P>
+            <button id="whisper-return">RETURN TO THE DOORS</button>
+            <div id="mirrors-container">
+                <p id="mirror-message"></p>
+                <button id="mirror-keyhole">UNLOCK THE HIDDEN KEYHOLE</button>
+                <p id="mirror-secret"></p>
+                <div>
+                   <button id="mirror-one">MIRROR I<br>The second mirror speaks the truth</button> 
+                   
+                   
+                </div>
+                <div>
+                    <button id="mirror-two">MIRROR II<br>The third mirror speaks the truth</button>
+
+                </div>
+                <div>
+                    <button id="mirror-three">MIRROR III<br>The first two mirrors are lying</button>
+                </div>
+                
+            </div>
+            
+           
+
+
+        </section>
+    </section>
+
+    <section id="forbidden-room">
+        <h2>THE FOTBIDDEN ROOM</h2>
+
+        <p>The doors behind you. A solitary chair stands beneath a flickering light.</p>
+
+        <p id="forbidden-message"></p>
+        <button id="leave-btn">LEAVE THE CHAMBER</button>
+        <button id="chair-btn">SIT IN THE CHAIR</button>
+
+        <button id="forbidden-return">RETURN TO THE DOORS</button>
+    </section>
+
+    <section  id="ending-screen">
+        <h2 id="ending-title"></h2>
+        <p id="ending-text"></p>
+        <button id="restart-btn">PLAY AGAIN</button>
+    </section>
+
+    <audio id="door-sound" src="asset/sound/doorsound.mp3" preload="auto"></audio>
+   
+
+
+
+  
+
+    
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
